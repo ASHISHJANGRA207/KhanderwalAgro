@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ashishjangra207.github.io/KhanderwalAgro/sitemap.xml
